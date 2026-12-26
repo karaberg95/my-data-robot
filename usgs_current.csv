@@ -1,7 +1,48 @@
 time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
-2026-12-26T10:22:39.850Z,33.65217,-116.71867,14.28,0.62,ml,29,54,0.04098,0.11,ci,ci41380663,2026-12-26T10:26:10.665Z,"10 km S of Idyllwild, CA",earthquake,0.19,0.36,0.27,13,automatic,ci,ci
+2026-12-26T16:26:08.098Z,58.704,-153.6,79.9,2.6,ml,97,82,0.2,0.6,ak,aka2026zoisun,2026-12-26T16:29:22.345Z,"82 km NNW of Aleneva, Alaska",earthquake,3.4,2.3186,0.2,55,automatic,ak,ak
+2026-12-26T16:25:25.800Z,36.626335144043,-121.28633117676,3.829999923706,1.65,md,10,108,0.02753,0.22,nc,nc75484406,2026-12-26T16:27:00.474Z,"17 km NW of Pinnacles, CA",earthquake,0.88,3.20000005,0.11,10,automatic,nc,nc
+2026-12-26T16:14:21.150Z,36.62850189209,-121.26999664307,6.7699999809265,1.72,md,18,65,0.07707,0.15,nc,nc75484401,2026-12-26T16:15:56.444Z,"16 km NW of Pinnacles, CA",earthquake,0.39,1.75999999,0.18,19,automatic,nc,nc
+2026-12-26T15:48:56.280Z,38.820331573486,-122.84200286865,1.9500000476837,1.86,md,12,124,0.01367,0.01,nc,nc75484396,2026-12-26T15:50:31.050Z,"9 km WNW of The Geysers, CA",earthquake,0.27,0.379999995,0.07,15,automatic,nc,nc
+2026-12-26T15:45:26.510Z,19.185832977295,-155.50199890137,28.200000762939,1.98,md,26,148,0.06228,0.180000007,hv,hv75089692,2026-12-26T15:48:57.810Z,"3 km SW of Pāhala, Hawaii",earthquake,0.65,1.05999994,0.1265658321212,9,automatic,hv,hv
+2026-12-26T15:39:56.180Z,17.9915,-68.217833333333,63.1,3.06,md,12,254,0.5428,0.26,pr,pr71542243,2026-12-26T16:01:01.810Z,"59 km SE of Boca de Yuma, Dominican Republic",earthquake,2.3,2.75,0.10631595646848,10,reviewed,pr,pr
+2026-12-26T15:37:12.938Z,58.718,-151.222,13.5,2.9,ml,100,141,0.6,0.6,ak,aka2026zohcqp,2026-12-26T15:41:02.168Z,"78 km SSE of Port Graham, Alaska",earthquake,3.7,3.243,0.1,64,automatic,ak,ak
+2026-12-26T15:21:36.122Z,61.252,-152.318,2.3,0.6,ml,5,133,0,0.2,ak,aka2026zogpcv,2026-12-26T15:24:22.137Z,"66 km WNW of Tyonek, Alaska",earthquake,11.2,14.8837,0.2,5,automatic,ak,ak
+2026-12-26T15:17:31.150Z,33.2905,-116.21633,10.78,1.16,ml,59,21,0.1025,0.17,ci,ci41380775,2026-12-26T15:21:00.264Z,"15 km ENE of Borrego Springs, CA",earthquake,0.14,0.4,0.15,27,automatic,ci,ci
+2026-12-26T15:12:07.800Z,38.793834686279,-122.76100158691,1.1399999856949,1.49,md,11,70,0.006855,0.01,nc,nc75484391,2026-12-26T15:13:45.860Z,"2 km NNW of The Geysers, CA",earthquake,0.26,0.419999987,0.21,12,automatic,nc,nc
+2026-12-26T14:59:09.400Z,36.62516784668,-121.28016662598,4.6399998664856,2.07,md,27,47,0.03121,0.2,nc,nc75484386,2026-12-26T15:00:45.867Z,"16 km NW of Pinnacles, CA",earthquake,0.4,1.23000002,0.21,27,automatic,nc,nc
+2026-12-26T14:57:59.731Z,58.098,-156.947,4.7,1.8,ml,21,182,0.1,0.5,ak,aka2026zofuqx,2026-12-26T14:59:21.860Z,"28 km ESE of Egegik, Alaska",earthquake,7.9,4.1642,0.2,11,automatic,ak,ak
+2026-12-26T14:57:32.650Z,-26.248,-70.8028,34.676,5,mb,48,138,0.208,0.87,us,us7000u8nl,2026-12-26T15:55:10.757Z,"77 km WNW of Diego de Almagro, Chile",earthquake,3.44,5.241,0.068,69,reviewed,us,us
+2026-12-26T14:50:41.298Z,58.223,-155.139,36.8,0.8,ml,12,126,0.1,0.3,ak,aka2026zofohy,2026-12-26T14:51:33.250Z,"83 km NNW of Karluk, Alaska",earthquake,8.7,5.4238,0.3,4,automatic,ak,ak
+2026-12-26T14:48:04.793Z,56.419,-157.679,72.1,2.2,ml,20,209,0.5,0.3,ak,aka2026zofmbi,2026-12-26T14:49:22.738Z,"46 km ENE of Chignik, Alaska",earthquake,20.1,8.5162,0.3,10,automatic,ak,ak
+2026-12-26T14:39:12.260Z,36.632667541504,-121.27233123779,7.5199999809265,2.79,md,60,27,0.07319,0.23,nc,nc75484381,2026-12-26T16:13:34.059Z,"16 km NW of Pinnacles, CA",earthquake,0.28,0.99000001,0.15,69,automatic,nc,nc
+2026-12-26T14:34:03.450Z,36.62483215332,-121.2876663208,-0.37999999523163,1.74,md,10,106,0.02581,0.2,nc,nc75484376,2026-12-26T14:35:40.609Z,"17 km NW of Pinnacles, CA",earthquake,0.65,4.53000021,0.17,9,automatic,nc,nc
+2026-12-26T14:33:59.800Z,35.43883,-119.99333,8.02,1.17,ml,13,92,0.02473,0.17,ci,ci41380767,2026-12-26T14:37:33.307Z,"10 km N of Simmler, CA",earthquake,0.33,0.7,0.26,14,automatic,ci,ci
+2026-12-26T14:20:01.647Z,61.415,-147.851,15.4,1.3,ml,7,125,0.3,0.1,ak,aka2026zoensr,2026-12-26T14:23:12.479Z,"45 km SSW of Glacier View, Alaska",earthquake,5.4,3.5292,0.3,5,automatic,ak,ak
+2026-12-26T13:49:02.795Z,61.091,-147.551,25.5,1.2,ml,8,135,0.3,0.9,ak,aka2026zodmwg,2026-12-26T13:50:02.405Z,"53 km WNW of Tatitlek, Alaska",earthquake,12.6,6.3128,0.5,5,automatic,ak,ak
+2026-12-26T13:10:30.143Z,62.813,-148.129,61.1,1.7,ml,12,90,0.2,0.8,ak,aka2026zocfky,2026-12-26T13:13:52.663Z,"76 km SSE of Cantwell, Alaska",earthquake,6.4,4.3133,0.4,8,automatic,ak,ak
+2026-12-26T12:38:57.393Z,60.613,-141.528,13.2,1.3,ml,7,114,0.2,0.6,ak,aka2026zobece,2026-12-26T12:40:21.965Z,"118 km SE of McCarthy, Alaska",earthquake,5.9,7.07,0.4,4,automatic,ak,ak
+2026-12-26T12:35:03.615Z,62.452,-150.624,73.8,2.2,ml,56,79,0.1,0.7,ak,aka2026zobasl,2026-12-26T12:38:03.168Z,"8 km SE of Petersville, Alaska",earthquake,2.6,2.8077,0.3,33,automatic,ak,ak
+2026-12-26T12:30:06.944Z,60.592,-141.563,15.9,1.5,ml,8,125,0.2,0.5,ak,aka2026zoawkk,2026-12-26T12:31:22.488Z,"119 km SE of McCarthy, Alaska",earthquake,5.5,3.095,0.4,5,automatic,ak,ak
+2026-12-26T12:18:26.543Z,58.205,-155.032,2.1,0.8,ml,9,113,0,0.2,ak,aka2026zoamhs,2026-12-26T12:19:00.812Z,"78 km NNW of Karluk, Alaska",earthquake,8.2,9.4099,0.3,4,automatic,ak,ak
+2026-12-26T12:05:23.190Z,33.238,-116.10317,6.25,0.85,ml,52,50,0.1069,0.19,ci,ci41380759,2026-12-26T16:13:47.290Z,"11 km NNE of Ocotillo Wells, CA",earthquake,0.17,1.01,0.12,21,reviewed,ci,ci
+2026-12-26T12:00:01.620Z,33.53967,-116.70417,6.35,0.11,ml,17,51,0.03774,0.11,ci,ci41380743,2026-12-26T16:14:04.904Z,"3 km WSW of Anza, CA",earthquake,0.21,0.49,0.14,4,reviewed,ci,ci
+2026-12-26T11:58:42.230Z,32.9635,-115.894,6.41,1.08,ml,40,33,0.08124,0.22,ci,ci41380735,2026-12-26T12:02:00.438Z,"27 km WSW of Westmorland, CA",earthquake,0.24,1.09,0.21,25,automatic,ci,ci
+2026-12-26T11:58:34.206Z,60.152,-140.814,5,1.8,ml,9,149,0.3,0.8,ak,aka2026znzvbo,2026-12-26T12:00:02.426Z,"90 km NW of Yakutat, Alaska",earthquake,6.8,,0.2,6,automatic,ak,ak
+2026-12-26T11:43:42.270Z,34.00117,-117.208,9.37,0.64,ml,41,49,0.06111,0.17,ci,ci41380727,2026-12-26T11:47:10.568Z,"6 km SSW of Redlands, CA",earthquake,0.19,0.43,0.16,20,automatic,ci,ci
+2026-12-26T11:36:09.595Z,63.14,-151.45,5,1.9,ml,21,49,0.4,0.7,ak,aka2026znzbql,2026-12-26T11:37:57.226Z,"46 km SSE of Denali National Park, Alaska",earthquake,2.6,,0.2,13,automatic,ak,ak
+2026-12-26T11:26:14.580Z,34.00217,-117.20417,9.45,1.74,ml,97,23,0.06055,0.15,ci,ci41380719,2026-12-26T16:17:45.525Z,"6 km SSW of Redlands, CA",earthquake,0.12,0.35,0.2,24,reviewed,ci,ci
+2026-12-26T11:24:08.730Z,62.225,-148.868,37,1.5,ml,10,104,0.5,0.7,ak,aka2026znyrfk,2026-12-26T11:25:37.703Z,"50 km N of Sutton-Alpine, Alaska",earthquake,6.5,5.6186,0.1,7,automatic,ak,ak
+2026-12-26T11:20:02.180Z,33.25317,-116.73117,5.88,0.29,ml,21,62,0.02878,0.14,ci,ci41380711,2026-12-26T16:18:07.575Z,"3 km ENE of Lake Henshaw, CA",earthquake,0.25,0.44,0.1,4,reviewed,ci,ci
+2026-12-26T11:10:57.620Z,31.488,-115.50167,7.27,2.79,ml,12,121,0.2598,0.27,ci,ci41380703,2026-12-26T16:18:22.447Z,"88 km SSW of Alberto Oviedo Mota, B.C., MX",earthquake,0.52,7.1,0.13,26,reviewed,ci,ci
+2026-12-26T10:52:26.380Z,36.0945,-117.8995,2.54,0.96,ml,23,71,0.1289,0.13,ci,ci41380695,2026-12-26T16:18:38.219Z,"7 km NE of Coso Junction, CA",earthquake,0.19,0.78,0.27,17,reviewed,ci,ci
+2026-12-26T10:48:28.340Z,33.19733,-116.38367,13.6,0.64,ml,41,30,0.07605,0.2,ci,ci41380687,2026-12-26T16:18:42.408Z,"7 km S of Borrego Springs, CA",earthquake,0.27,0.61,0.15,13,reviewed,ci,ci
+2026-12-26T10:36:51.120Z,37.416667938232,-118.54916381836,9.6300001144409,2.27,md,20,113,0.09641,0.08,nc,nc75484356,2026-12-26T11:07:24.731Z,"4 km E of Round Valley, CA",earthquake,0.3,1.03999996,0.32,17,automatic,nc,nc
+2026-12-26T10:34:37.340Z,19.151500701904,-155.51916503906,30.809999465942,1.95,md,12,189,0.05407,0.140000001,hv,hv75089662,2026-12-26T10:38:03.670Z,"7 km SW of Pāhala, Hawaii",earthquake,0.98,0.899999976,0.1622429243768,11,automatic,hv,hv
+2026-12-26T10:28:58.780Z,33.24033,-116.1025,8.88,0.8,ml,46,49,0.1055,0.19,ci,ci41380671,2026-12-26T16:19:41.361Z,"11 km NNE of Ocotillo Wells, CA",earthquake,0.22,0.76,0.16,18,reviewed,ci,ci
+2026-12-26T10:28:38.174Z,59.216,-152.755,83.8,2.1,ml,29,114,0.5,0.4,ak,aka2026znwvct,2026-12-26T10:30:02.548Z,"50 km WSW of Nanwalek, Alaska",earthquake,5.3,4.3764,0.1,9,automatic,ak,ak
+2026-12-26T10:22:39.850Z,33.65217,-116.71867,14.28,0.62,ml,29,54,0.04098,0.11,ci,ci41380663,2026-12-26T16:19:57.891Z,"10 km S of Idyllwild, CA",earthquake,0.19,0.36,0.27,13,reviewed,ci,ci
 2026-12-26T10:18:05.091Z,39.3065,-119.0755,8.5871,1.98,ml,23,92,0.061,0.1884,nn,nn00928593,2026-12-26T10:20:00.028Z,"17 km SE of Silver Springs, Nevada",earthquake,,0.6834,0.29,10,automatic,nn,nn
-2026-12-26T10:10:51.140Z,36.245998382568,-89.477836608887,10.239999771118,3.73000002,md,53,27,0.0286,0.170000002,nm,nm60629736,2026-12-26T10:26:36.213Z,"2 km SSE of Ridgely, Tennessee",earthquake,0.26,0.529999971,2.18000007,59,reviewed,nm,nm
+2026-12-26T10:10:51.190Z,36.2435,-89.481333333333,9.89,3.67,mw,72,34,0.02703,0.17,nm,nm60629736,2026-12-26T16:32:02.316Z,"2 km SSE of Ridgely, Tennessee",earthquake,0.2,0.3,,13,reviewed,nm,nm
 2026-12-26T09:40:13.460Z,38.833168029785,-122.79333496094,2.420000076294,1.24,md,18,52,0.005731,0.02,nc,nc75484346,2026-12-26T09:41:49.499Z,"6 km WNW of Cobb, CA",earthquake,0.23,0.439999998,0.21,19,automatic,nc,nc
 2026-12-26T09:29:02.430Z,64.136,-151.205,11.8,1.7,ml,12,176,0.1,0.6,ak,aka2026znuvkx,2026-12-26T09:30:22.643Z,"61 km ENE of Lake Minchumina, Alaska",earthquake,7.3,3.3216,0.1,5,automatic,ak,ak
 2026-12-26T09:25:20.970Z,38.782665252685,-122.76583099365,3.829999923706,0.85,md,10,79,0.01193,0.02,nc,nc75484341,2026-12-26T09:26:59.220Z,"1 km NW of The Geysers, CA",earthquake,0.42,1.13999999,0.14,9,automatic,nc,nc
@@ -12,12 +53,12 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-26T09:12:27.759Z,64.451,-150.023,5,1.5,ml,12,109,0.4,0.4,ak,aka2026znuhbd,2026-12-26T09:13:42.692Z,"42 km WNW of Anderson, Alaska",earthquake,5.1,,0.2,5,automatic,ak,ak
 2026-12-26T09:08:15.500Z,61.848,-150.722,64.9,1.9,ml,30,69,0.4,0.5,ak,aka2026znudkn,2026-12-26T09:09:21.981Z,"35 km NNW of Susitna, Alaska",earthquake,5,4.3643,0.2,7,automatic,ak,ak
 2026-12-26T09:02:25.345Z,64.952,-148.907,1,1.8,ml,15,113,0.3,0.7,ak,aka2026zntyit,2026-12-26T09:04:32.295Z,"30 km SE of Minto, Alaska",earthquake,3.8,3.2442,0.2,11,automatic,ak,ak
-2026-12-26T08:58:07.116Z,29.0843,105.6369,10,5.1,mb,60,48,7.044,0.6,us,us7000u8mq,2026-12-26T09:34:10.417Z,"0 km WNW of Yunjin, China",earthquake,9.46,1.877,0.076,56,reviewed,us,us
+2026-12-26T08:58:07.116Z,29.0843,105.6369,10,5.1,mb,60,48,7.044,0.6,us,us7000u8mq,2026-12-26T13:34:22.047Z,"0 km WNW of Yunjin, China",earthquake,9.46,1.877,0.076,56,reviewed,us,us
 2026-12-26T08:56:05.974Z,32.9365,76.4055,21.843,4.6,mb,34,211,2.722,0.68,us,us7000u8mn,2026-12-26T09:32:22.040Z,"49 km NNE of Chamba, India",earthquake,12.01,8.687,0.109,25,reviewed,us,us
 2026-12-26T08:48:18.604Z,59.45,-153.068,93.2,2.2,ml,31,129,0.6,0.4,ak,aka2026zntmdi,2026-12-26T08:49:52.805Z,"65 km W of Nanwalek, Alaska",earthquake,6.3,3.734,0.2,9,automatic,ak,ak
 2026-12-26T08:37:05.070Z,33.59633,-116.69667,2.07,0.3,ml,24,34,0.0459,0.17,ci,ci41380655,2026-12-26T08:40:24.493Z,"5 km NNW of Anza, CA",earthquake,0.2,0.25,0.15,6,automatic,ci,ci
 2026-12-26T08:35:54.640Z,33.6525,-116.71833,14.95,0.7,ml,28,54,0.04059,0.1,ci,ci41380647,2026-12-26T08:39:23.600Z,"10 km S of Idyllwild, CA",earthquake,0.17,0.35,0.25,21,automatic,ci,ci
-2026-12-26T08:34:12.760Z,33.65017,-116.72033,14.6,0.72,ml,31,55,0.06106,0.13,ci,ci41380639,2026-12-26T08:37:37.495Z,"10 km S of Idyllwild, CA",earthquake,0.22,0.36,0.24,19,automatic,ci,ci
+2026-12-26T08:34:12.760Z,33.65017,-116.72033,14.6,0.72,ml,31,55,0.06106,0.13,ci,ci41380639,2026-12-26T16:20:58.011Z,"10 km S of Idyllwild, CA",earthquake,0.22,0.36,0.24,19,reviewed,ci,ci
 2026-12-26T08:32:53.871Z,59.594,-153.062,103.1,2.2,ml,35,87,0.4,0.5,ak,aka2026znsywy,2026-12-26T08:35:01.698Z,"62 km ESE of Pedro Bay, Alaska",earthquake,6.1,3.3115,0.2,13,automatic,ak,ak
 2026-12-26T08:27:56.882Z,57.634,-155.722,5,1.7,ml,20,156,0.3,0.5,ak,aka2026znsulb,2026-12-26T08:29:11.863Z,"76 km W of Karluk, Alaska",earthquake,6.3,,0.2,8,automatic,ak,ak
 2026-12-26T08:26:35.338Z,66.033,-149.921,5,1.8,ml,11,109,0.2,0.5,ak,aka2026znstgx,2026-12-26T08:28:12.284Z,"37 km W of Stevens Village, Alaska",earthquake,5.4,,0.2,5,automatic,ak,ak
@@ -37,12 +78,11 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-26T07:17:48.280Z,7.8166,-77.5747,32.459,4.4,mb,28,109,1.579,0.78,us,us7000u8mg,2026-12-26T08:54:28.040Z,"20 km SSW of Púcuro, Panama",earthquake,5.22,5.815,0.126,18,reviewed,us,us
 2026-12-26T07:17:17.100Z,33.67483,-116.767,14.4,0.78,ml,25,62,0.05704,0.16,ci,ci41380575,2026-12-26T07:20:43.446Z,"9 km SSW of Idyllwild, CA",earthquake,0.27,0.6,0.29,11,automatic,ci,ci
 2026-12-26T07:17:07.120Z,33.67183,-116.7685,14.92,0.7,ml,39,31,0.07803,0.14,ci,ci41380567,2026-12-26T07:20:39.430Z,"9 km SSW of Idyllwild, CA",earthquake,0.19,0.36,0.26,19,automatic,ci,ci
-2026-12-26T07:16:20.750Z,35.92317,-117.7005,2.3,1,ml,21,39,0.04758,0.14,ci,ci41380559,2026-12-26T07:20:35.358Z,"19 km E of Little Lake, CA",earthquake,0.18,0.27,0.16,16,automatic,ci,ci
+2026-12-26T07:16:20.750Z,35.92317,-117.7005,2.3,1,ml,21,39,0.04758,0.14,ci,ci41380559,2026-12-26T16:30:46.541Z,"19 km E of Little Lake, CA",earthquake,0.18,0.27,0.16,16,reviewed,ci,ci
 2026-12-26T07:00:40.522Z,58.731,-154.748,75.1,1.2,ml,8,277,0.2,0.1,ak,aka2026znpwuj,2026-12-26T07:01:46.194Z,"78 km S of Kokhanok, Alaska",earthquake,73.2,55.8248,0.5,4,automatic,ak,ak
 2026-12-26T06:38:28.144Z,54.267,-163.736,72.5,2.5,ml,28,207,0.4,0.3,ak,aka2026znpdnk,2026-12-26T07:01:00.401Z,"68 km SSW of False Pass, Alaska",earthquake,17.7,6.996,0.2,19,reviewed,ak,ak
 2026-12-26T06:24:21.817Z,38.1428,-117.9201,6.9968,1.57,ml,8,132,0.472,0.2999,nn,nn00928592,2026-12-26T06:26:57.058Z,"32 km SSE of Mina, Nevada",earthquake,,2.0777,0.39,2,automatic,nn,nn
 2026-12-26T06:24:04.620Z,33.9575,-117.9165,9.21,0.81,ml,23,160,0.05915,0.21,ci,ci41380551,2026-12-26T06:27:34.583Z,"2 km SSW of Rowland Heights, CA",earthquake,0.51,0.84,0.2,31,automatic,ci,ci
-2026-12-26T06:19:36.410Z,33.49983,-116.9035,4.61,0.43,ml,9,110,0.1534,0.15,ci,ci41380543,2026-12-26T06:23:01.477Z,"7 km NNW of Aguanga, CA",earthquake,0.71,2.37,0.03,3,automatic,ci,ci
 2026-12-26T06:13:20.709Z,63.642,-148.718,86.3,1.9,ml,17,102,0.1,0.8,ak,aka2026znohsu,2026-12-26T06:25:26.296Z,"14 km SE of Denali Park, Alaska",earthquake,6.9,3.89,0.4,11,reviewed,ak,ak
 2026-12-26T06:07:38.818Z,56.116,-157.613,38.3,2.4,ml,23,231,0.6,0.4,ak,aka2026znocsu,2026-12-26T06:20:39.210Z,"52 km ESE of Chignik, Alaska",earthquake,6.6,8.1008,0.2,17,reviewed,ak,ak
 2026-12-26T05:55:35.869Z,61.669,-150.417,46.2,1.9,ml,23,65,0.3,0.6,ak,aka2026znnsis,2026-12-26T06:19:27.151Z,"14 km NNE of Susitna, Alaska",earthquake,3.6,5.3169,0.2,13,reviewed,ak,ak
@@ -57,11 +97,11 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-26T05:05:31.263Z,60.915,-151.635,81.6,1.6,ml,21,69,0.3,0.3,ak,aka2026znmayi,2026-12-26T05:18:24.943Z,"31 km NW of Nikiski, Alaska",earthquake,5.4,4.4162,0.3,14,reviewed,ak,ak
 2026-12-26T05:05:02.791Z,-9.2832,158.0181,10,4.6,mb,17,82,1.913,0.22,us,us7000u8ly,2026-12-26T07:19:23.040Z,"183 km SE of Gizo, Solomon Islands",earthquake,9.86,1.913,0.141,15,reviewed,us,us
 2026-12-26T05:03:46.243Z,61.647,-146.395,30.8,1.7,ml,21,87,0.3,0.8,ak,aka2026znlzip,2026-12-26T05:16:19.936Z,"43 km SSE of Nelchina, Alaska",earthquake,3.7,2.9028,0.3,13,reviewed,ak,ak
-2026-12-26T04:57:02.570Z,33.72383,-116.756,16.06,0.48,ml,17,105,0.08774,0.09,ci,ci41380527,2026-12-26T05:00:20.978Z,"4 km WSW of Idyllwild, CA",earthquake,0.24,0.58,0.28,8,automatic,ci,ci
+2026-12-26T04:57:02.570Z,33.72383,-116.756,16.06,0.48,ml,17,105,0.08774,0.09,ci,ci41380527,2026-12-26T16:33:17.863Z,"4 km WSW of Idyllwild, CA",earthquake,0.24,0.58,0.28,8,reviewed,ci,ci
 2026-12-26T04:56:18.037Z,59.508,-153.571,126.6,2.3,ml,61,79,0.1,0.7,ak,aka2026znlsxz,2026-12-26T05:14:24.785Z,"43 km SE of Pedro Bay, Alaska",earthquake,5.1,2.2542,0.3,37,reviewed,ak,ak
 2026-12-26T04:54:13.870Z,39.458499908447,-122.94083404541,10.460000038147,1.69,md,5,125,0.05575,0.02,nc,nc75484256,2026-12-26T04:55:48.443Z,"6 km NNE of Lake Pillsbury, CA",earthquake,0.43,0.889999986,0.07,4,automatic,nc,nc
 2026-12-26T04:52:11.992Z,63.053,-150.428,108.2,1.9,ml,21,65,0.6,0.3,ak,aka2026znlpjy,2026-12-26T05:10:46.624Z,"64 km NNE of Petersville, Alaska",earthquake,4.6,3.9146,0.2,13,reviewed,ak,ak
-2026-12-26T04:39:14.740Z,33.66667,-116.75467,13.58,0.57,ml,18,66,0.05577,0.12,ci,ci41380519,2026-12-26T04:42:45.395Z,"9 km SSW of Idyllwild, CA",earthquake,0.26,0.6,0.25,14,automatic,ci,ci
+2026-12-26T04:39:14.740Z,33.66667,-116.75467,13.58,0.57,ml,18,66,0.05577,0.12,ci,ci41380519,2026-12-26T16:34:03.827Z,"9 km SSW of Idyllwild, CA",earthquake,0.26,0.6,0.25,14,reviewed,ci,ci
 2026-12-26T04:33:48.242Z,57.606,-152.571,30.9,2.4,ml,23,202,0.2,0.4,ak,aka2026znkyur,2026-12-26T04:49:24.245Z,"10 km SE of Womens Bay, Alaska",earthquake,7.7,3.3526,0.1,19,reviewed,ak,ak
 2026-12-26T04:08:55.384Z,61.524,-150.753,69.4,1.7,ml,12,112,0.1,0.4,ak,aka2026znkdvm,2026-12-26T04:26:18.775Z,"12 km W of Susitna, Alaska",earthquake,8,5.1346,0.2,8,reviewed,ak,ak
 2026-12-26T04:03:23.213Z,63.353,-144.98,10,1.8,ml,17,58,0.4,0.9,ak,aka2026znjzbe,2026-12-26T04:09:24.758Z,"36 km SSW of Dry Creek, Alaska",earthquake,3.9,0,0.3,13,reviewed,ak,ak
@@ -104,6 +144,7 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-25T23:56:59.310Z,33.86117,-116.78083,13.55,0.49,ml,27,44,0.1596,0.1,ci,ci41380439,2026-12-26T00:00:30.904Z,"6 km S of Cabazon, CA",earthquake,0.15,0.46,0.24,16,automatic,ci,ci
 2026-12-25T23:56:24.970Z,58.806,-153.546,18.6,2,ml,18,218,0.1,0.7,ak,aka2026znbsxm,2026-12-25T23:59:32.171Z,"91 km NNW of Aleneva, Alaska",earthquake,9.2,3.2463,0.2,12,automatic,ak,ak
 2026-12-25T23:52:12.599Z,62.819,-150.818,100.1,2,ml,21,78,0.3,0.3,ak,aka2026znbpcs,2026-12-25T23:54:11.154Z,"36 km N of Petersville, Alaska",earthquake,4.6,3.883,0.2,13,automatic,ak,ak
+2026-12-25T23:47:40.690Z,34.729166666667,-85.008,10.53,2.26,md,15,70,0.1022,0.11,se,se60506783,2026-12-26T14:44:20.180Z,"5 km SW of Dalton, Georgia",earthquake,0.42,1.33,0.083743766402846,13,reviewed,se,se
 2026-12-25T23:40:01.263Z,58.471,-154.271,7.9,1.6,ml,16,212,0.1,0.3,ak,aka2026znbesf,2026-12-25T23:41:01.652Z,"92 km WNW of Aleneva, Alaska",earthquake,9.2,5.4362,0.4,4,automatic,ak,ak
 2026-12-25T23:36:34.180Z,33.16483,-115.64733,4.35,2.26,ml,59,35,0.02942,0.26,ci,ci41380431,2026-12-25T23:47:45.010Z,"13 km WNW of Calipatria, CA",earthquake,0.23,0.62,0.19,27,automatic,ci,ci
 2026-12-25T23:33:15.575Z,57.807,-155.59,93,1.3,ml,10,202,0.2,0.2,ak,aka2026znayvs,2026-12-25T23:34:21.856Z,"72 km WNW of Karluk, Alaska",earthquake,16.1,5.4386,0.1,5,automatic,ak,ak
@@ -177,75 +218,3 @@ time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,
 2026-12-25T16:53:01.333Z,59.621,-138.901,1,2.7,ml,41,116,0.3,0.9,ak,aka2026zmnpwe,2026-12-25T21:36:24.040Z,"47 km E of Yakutat, Alaska",earthquake,6.2,3.017,0.1,20,automatic,ak,ak
 2026-12-25T16:46:02.200Z,33.18533,-116.73683,10.4,1.42,ml,82,17,0.05375,0.2,ci,ci41380239,2026-12-25T16:59:56.690Z,"7 km SSE of Lake Henshaw, CA",earthquake,0.15,0.33,0.17,27,reviewed,ci,ci
 2026-12-25T16:43:46.710Z,33.19117,-116.01833,9.07,0.82,ml,29,58,0.03833,0.15,ci,ci41380231,2026-12-25T17:44:32.087Z,"12 km ENE of Ocotillo Wells, CA",earthquake,0.2,0.45,0.17,17,reviewed,ci,ci
-2026-12-25T16:26:57.567Z,59.56,-138.97,0.1,2.7,ml,36,140,0.2,0.8,ak,aka2026zmmtgr,2026-12-25T16:31:22.806Z,"42 km E of Yakutat, Alaska",earthquake,7.3,3.4694,0.2,26,automatic,ak,ak
-2026-12-25T16:25:41.870Z,19.344333648682,-155.12266540527,2.9800000190735,3,ml,52,113,0.0404,0.25999999,hv,hv75089337,2026-12-25T21:27:55.040Z,"13 km S of Fern Forest, Hawaii",earthquake,0.34,0.730000019,0.3,42,automatic,hv,hv
-2026-12-25T16:22:38.378Z,59.557,-138.943,6.1,2.3,ml,20,178,0.3,0.7,ak,aka2026zmmplr,2026-12-25T16:24:32.193Z,"44 km E of Yakutat, Alaska",earthquake,13.9,5.2957,0.1,6,automatic,ak,ak
-2026-12-25T16:22:26.040Z,37.816501617432,-122.07033538818,1.3799999952316,3.46,md,45,59,0.005794,0.57,nc,nc75484086,2026-12-26T06:04:27.005Z,"5 km SW of Alamo, CA",earthquake,0.69,1.08000004,0.1,50,automatic,nc,nc
-2026-12-25T16:18:38.780Z,34.29367,-117.037,5.48,1.13,ml,55,29,0.04509,0.15,ci,ci41380223,2026-12-25T16:22:10.835Z,"12 km NE of Running Springs, CA",earthquake,0.16,0.43,0.17,27,automatic,ci,ci
-2026-12-25T16:18:38.342Z,51.8627,177.2574,10,3.4,ml,12,331,0.783,0.47,us,us7000u8jm,2026-12-25T21:25:12.040Z,"298 km ESE of Attu Station, Alaska",earthquake,5.42,1.979,0.105,12,reviewed,us,us
-2026-12-25T16:16:28.641Z,59.449,-138.999,11.1,2.2,ml,17,204,0.3,0.7,ak,aka2026zmmkcm,2026-12-25T16:18:32.072Z,"42 km ESE of Yakutat, Alaska",earthquake,10.4,4.2919,0.3,5,automatic,ak,ak
-2026-12-25T16:15:20.740Z,59.494,-138.936,9.1,2,ml,9,214,0.3,0.6,ak,aka2026zmmjdt,2026-12-25T16:17:21.394Z,"45 km E of Yakutat, Alaska",earthquake,25.3,5.609,0.4,4,automatic,ak,ak
-2026-12-25T16:15:10.020Z,38.78133392334,-122.75666809082,1.4099999666214,0.71,md,8,72,0.01275,0.02,nc,nc75484026,2026-12-25T16:16:45.215Z,"0 km N of The Geysers, CA",earthquake,0.38,0.730000019,0.11,8,automatic,nc,nc
-2026-12-25T16:11:52.683Z,59.577,-138.882,11.3,2.3,ml,14,195,0.3,0.4,ak,aka2026zmmgdv,2026-12-25T16:14:02.746Z,"47 km E of Yakutat, Alaska",earthquake,20.9,6.3535,0.2,7,automatic,ak,ak
-2026-12-25T16:08:38.057Z,51.6193,177.192,10,3.6,ml,16,326,0.89,0.41,us,us7000u8jl,2026-12-25T21:19:01.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,6.9,1.982,0.091,16,reviewed,us,us
-2026-12-25T16:07:30.970Z,34.38967,-117.71933,7.5,1.08,ml,36,33,0.03484,0.16,ci,ci41380215,2026-12-25T17:51:18.802Z,"8 km SW of Pinon Hills, CA",earthquake,0.21,0.52,0.23,27,reviewed,ci,ci
-2026-12-25T16:07:04.420Z,38.84033203125,-122.83782958984,1.5099999904633,0.75,md,14,114,0.002525,0.03,nc,nc75484016,2026-12-25T16:08:40.040Z,"10 km NW of The Geysers, CA",earthquake,0.27,0.360000014,0.29,14,automatic,nc,nc
-2026-12-25T16:02:29.280Z,38.838665008545,-122.83866882324,1.2400000095367,0.19,md,7,91,0.01578,0.03,nc,nc75484011,2026-12-25T16:04:05.049Z,"10 km NW of The Geysers, CA",earthquake,0.45,1.28999996,0.08,7,automatic,nc,nc
-2026-12-25T15:57:04.284Z,59.544,-138.994,11,3.7,ml,110,116,0.2,0.9,ak,aka2026zmltiz,2026-12-25T21:11:52.920Z,"41 km E of Yakutat, Alaska",earthquake,3.8,2.3425,0.2,62,reviewed,ak,ak
-2026-12-25T15:53:11.614Z,45.5967,27.1296,10,4,mb,25,72,1.458,0.98,us,us7000u8ib,2026-12-25T21:01:21.040Z,"3 km N of Gugeşti, Romania",earthquake,6.96,1.972,0.184,8,reviewed,us,us
-2026-12-25T15:47:34.000Z,59.6,-139.1,8,4.1,ml,4,71,0.01616968,0.01,at,attqlyja,2026-12-25T15:59:05.361Z,"35 km E of Yakutat, Alaska",earthquake,,,,4,automatic,at,at
-2026-12-25T15:46:36.805Z,59.526,-139.073,5,4,ml,144,112,1.6,0.9,ak,aka2026zmlkgb,2026-12-25T17:53:43.597Z,"37 km E of Yakutat, Alaska",earthquake,3.4,0,0.2,85,reviewed,ak,ak
-2026-12-25T15:38:22.490Z,38.740333557129,-122.73016357422,5.0199999809265,0.75,md,8,213,0.01671,0.07,nc,nc75484006,2026-12-25T15:39:59.623Z,"5 km SSE of The Geysers, CA",earthquake,1.1,0.660000026,0.4,9,automatic,nc,nc
-2026-12-25T15:36:44.660Z,38.799667358398,-122.77333068848,1.3600000143051,0.72,md,9,90,0.01311,0.01,nc,nc75484001,2026-12-25T15:38:19.702Z,"3 km NNW of The Geysers, CA",earthquake,0.32,0.670000017,0.08,9,automatic,nc,nc
-2026-12-25T15:26:18.670Z,38.747165679932,-122.71366882324,2.1199998855591,1.93,md,30,85,0.01686,0.05,nc,nc75483991,2026-12-25T15:27:54.880Z,"4 km SSW of Anderson Springs, CA",earthquake,0.3,0.360000014,0.18,29,automatic,nc,nc
-2026-12-25T15:22:38.472Z,56.292,-156.582,16.3,2.6,ml,11,238,1,0.3,ak,aka2026zmkple,2026-12-25T15:24:02.555Z,"112 km E of Chignik, Alaska",earthquake,12.1,11.8576,0.2,5,automatic,ak,ak
-2026-12-25T15:21:28.560Z,38.84400177002,-122.83032989502,1.1399999856949,0.77,md,10,120,0.00674,0.02,nc,nc75483986,2026-12-25T15:23:05.829Z,"10 km WNW of Cobb, CA",earthquake,0.29,0.620000005,0.19,11,automatic,nc,nc
-2026-12-25T15:19:36.510Z,47.0475,-121.8965,15.91,1.98,ml,14,100,0.1007,0.11,uw,uw714153341,2026-12-25T16:16:32.057Z,"12 km ESE of Carbonado, Washington",earthquake,0.33,0.69,0.26431255038085,10,reviewed,uw,uw
-2026-12-25T15:18:44.850Z,33.68083,-116.774,16.07,0.5,ml,25,92,0.05834,0.08,ci,ci41380207,2026-12-25T17:45:48.136Z,"8 km SW of Idyllwild, CA",earthquake,0.21,0.38,0.16,10,reviewed,ci,ci
-2026-12-25T15:18:16.354Z,13.787,-93.2365,10,4.9,mb,40,215,2.698,0.98,us,us7000u8i2,2026-12-25T15:48:57.040Z,"135 km SW of Puerto Madero, Mexico",earthquake,8.19,1.816,0.042,176,reviewed,us,us
-2026-12-25T14:58:19.974Z,61.578,-149.767,63,1.7,ml,31,69,0.5,0.6,ak,aka2026zmjujj,2026-12-25T14:59:33.699Z,"6 km SSE of Houston, Alaska",earthquake,4.5,4.5728,0.1,5,automatic,ak,ak
-2026-12-25T14:54:42.860Z,34.28,-117.61283,10.49,1.42,ml,60,36,0.05585,0.17,ci,ci41380199,2026-12-25T17:53:07.250Z,"9 km SSE of Wrightwood, CA",earthquake,0.18,0.23,0.23,28,reviewed,ci,ci
-2026-12-25T14:52:33.100Z,38.841835021973,-122.83716583252,3.25,0.67,md,8,134,0.003496,0.03,nc,nc75483981,2026-12-25T14:54:10.341Z,"10 km NW of The Geysers, CA",earthquake,0.51,2.22000003,0.4,10,automatic,nc,nc
-2026-12-25T14:48:55.970Z,33.79317,-116.166,7.28,1.27,ml,53,67,0.04637,0.13,ci,ci41380191,2026-12-25T17:47:34.760Z,"9 km NNE of Indio, CA",earthquake,0.15,0.34,0.13,26,reviewed,ci,ci
-2026-12-25T14:48:45.209Z,56.776,-156.034,14,2.2,ml,10,173,0.9,0.4,ak,aka2026zmjmby,2026-12-25T14:50:12.979Z,"115 km W of Akhiok, Alaska",earthquake,8.6,4.6479,0.1,6,automatic,ak,ak
-2026-12-25T14:46:42.817Z,39.5516,73.1362,10,4.5,mb,26,136,0.955,1.25,us,us7000u8hq,2026-12-25T20:47:57.040Z,"74 km E of Kyzyl-Eshme, Kyrgyzstan",earthquake,5.75,1.937,0.127,18,reviewed,us,us
-2026-12-25T14:34:18.802Z,58.583,-154.197,10.6,1.5,ml,21,183,0.1,0.7,ak,aka2026zmiziw,2026-12-25T14:35:31.925Z,"95 km NW of Aleneva, Alaska",earthquake,7.2,3.2313,0.5,5,automatic,ak,ak
-2026-12-25T14:32:10.607Z,57.821,-155.628,30.2,1.3,ml,7,208,0.2,0.6,ak,aka2026zmixru,2026-12-25T14:35:02.066Z,"75 km WNW of Karluk, Alaska",earthquake,14.7,11.3138,0.2,4,automatic,ak,ak
-2026-12-25T14:28:23.557Z,61.368,-146.639,20.9,2,ml,42,84,0.4,0.9,ak,aka2026zmiuki,2026-12-25T14:30:14.155Z,"30 km NNW of Valdez, Alaska",earthquake,2.7,2.06,0.1,15,automatic,ak,ak
-2026-12-25T14:21:04.987Z,57.634,-150.989,12.3,2.7,ml,26,223,0.9,0.4,ak,aka2026zmioau,2026-12-25T20:15:19.040Z,"77 km E of Chiniak, Alaska",earthquake,21.7,8.3659,0.2,17,automatic,ak,ak
-2026-12-25T14:19:35.210Z,38.841331481934,-122.87616729736,2.5099999904633,1.06,md,17,87,0.006041,0.02,nc,nc75483966,2026-12-25T14:21:10.375Z,"13 km NW of The Geysers, CA",earthquake,0.43,0.479999989,0.13,20,automatic,nc,nc
-2026-12-25T14:08:01.200Z,19.209999084473,-155.50050354004,31.25,2.31,md,35,72,0.0382,0.189999998,hv,hv75089307,2026-12-25T14:11:30.180Z,"2 km WNW of Pāhala, Hawaii",earthquake,0.69,0.75,0.14736257520894,9,automatic,hv,hv
-2026-12-25T14:00:29.570Z,38.840667724609,-122.875831604,2.3399999141693,1.02,md,16,83,0.00567,0.02,nc,nc75483956,2026-12-25T14:02:04.958Z,"13 km NW of The Geysers, CA",earthquake,0.36,0.469999999,0.09,17,automatic,nc,nc
-2026-12-25T13:43:54.335Z,56.93,-156.169,11.4,2.2,ml,19,238,0.7,0.7,ak,aka2026zmhhug,2026-12-25T13:45:12.054Z,"98 km SE of Ugashik, Alaska",earthquake,10.1,4.2769,0.2,5,automatic,ak,ak
-2026-12-25T13:34:06.560Z,38.807834625244,-122.79499816894,3.2400000095367,1.07,md,26,45,0.0002729,0.01,nc,nc75483946,2026-12-25T13:35:45.321Z,"5 km NW of The Geysers, CA",earthquake,0.24,0.449999988,0.13,27,automatic,nc,nc
-2026-12-25T13:29:10.097Z,59.802,-152.44,5,1.3,ml,7,309,0.4,1.1,ak,aka2026zmgvbj,2026-12-25T13:30:02.880Z,"34 km W of Anchor Point, Alaska",earthquake,32.1,,0.2,5,automatic,ak,ak
-2026-12-25T13:25:19.380Z,38.810832977295,-122.79333496094,3.2300000190735,0.76,md,11,68,0.003248,0.02,nc,nc75483941,2026-12-25T13:26:54.772Z,"5 km NW of The Geysers, CA",earthquake,0.39,1.11000001,0.06,14,automatic,nc,nc
-2026-12-25T13:15:57.724Z,51.8877,177.3627,10,3.4,ml,13,330,0.715,0.38,us,us7000u8jk,2026-12-25T21:12:27.040Z,"Rat Islands, Aleutian Islands, Alaska",earthquake,7.38,1.982,0.097,14,reviewed,us,us
-2026-12-25T13:12:32.660Z,38.840667724609,-122.83750152588,1.7300000190735,0.64,md,17,87,0.002605,0.02,nc,nc75483936,2026-12-25T13:14:10.907Z,"10 km NW of The Geysers, CA",earthquake,0.23,0.660000026,0.26,18,automatic,nc,nc
-2026-12-25T13:12:17.130Z,38.840167999268,-122.83683013916,1.8999999761581,2.1,md,33,59,0.01709,0.03,nc,nc75483931,2026-12-25T13:37:26.885Z,"10 km NW of The Geysers, CA",earthquake,0.18,0.280000001,0.12,34,automatic,nc,nc
-2026-12-25T13:02:25.750Z,59.866,-153.092,129.7,2.1,ml,54,83,0.1,0.6,ak,aka2026zmfxcx,2026-12-25T13:04:52.792Z,"57 km E of Pedro Bay, Alaska",earthquake,5.4,2.2816,0.4,22,automatic,ak,ak
-2026-12-25T12:56:46.226Z,59.928,-153.319,157.6,2.1,ml,31,152,0.1,0.5,ak,aka2026zmftag,2026-12-25T12:58:53.151Z,"46 km ENE of Pedro Bay, Alaska",earthquake,7.9,4.2767,0.1,12,automatic,ak,ak
-2026-12-25T12:56:15.710Z,38.823333740234,-122.81099700928,3.0199999809265,0.7,md,12,79,0.0007236,0.01,nc,nc75483921,2026-12-25T12:57:49.599Z,"7 km NW of The Geysers, CA",earthquake,0.42,1.07000005,0.17,13,automatic,nc,nc
-2026-12-25T12:49:12.720Z,34.5125,-118.08717,8.63,1.3,ml,49,44,0.03827,0.12,ci,ci41380183,2026-12-25T18:01:17.450Z,"3 km ENE of Vincent, CA",earthquake,0.13,0.23,0.24,26,reviewed,ci,ci
-2026-12-25T12:30:03.590Z,33.301,-116.22317,11.09,0.64,ml,37,39,0.1111,0.15,ci,ci41380175,2026-12-25T17:48:05.263Z,"15 km ENE of Borrego Springs, CA",earthquake,0.24,0.42,0.07,7,reviewed,ci,ci
-2026-12-25T12:27:49.193Z,59.989,-153.228,134.9,2.4,ml,94,77,0.1,0.7,ak,aka2026zmeuai,2026-12-25T12:30:52.405Z,"54 km ENE of Pedro Bay, Alaska",earthquake,5.1,1.6774,0.2,48,automatic,ak,ak
-2026-12-25T12:03:57.100Z,33.74167,-117.82067,12.48,0.78,ml,30,175,0.0586,0.15,ci,ci41380167,2026-12-25T12:07:22.488Z,"1 km SE of Tustin, CA",earthquake,0.38,0.43,0.22,20,automatic,ci,ci
-2026-12-25T12:03:12.398Z,61.258,-147.679,1.7,1.1,ml,11,97,0.2,0.7,ak,aka2026zmdynh,2026-12-25T12:04:32.680Z,"61 km S of Glacier View, Alaska",earthquake,4.5,8.433,0.5,7,automatic,ak,ak
-2026-12-25T12:02:44.613Z,53.855,-153.619,20,3.4,ml,28,279,2.3,0.7,ak,aka2026zmdyjy,2026-12-25T20:50:31.242Z,"south of Alaska",earthquake,6.9,0,0.1,21,reviewed,ak,ak
-2026-12-25T11:53:26.200Z,19.137666702271,-155.2696685791,32.79999923706,1.87,md,12,254,0.149,0.200000003,hv,hv75089292,2026-12-25T11:56:50.470Z,"23 km ESE of Pāhala, Hawaii",earthquake,1.94,1.67999995,0.21630995828992,13,automatic,hv,hv
-2026-12-25T11:51:42.720Z,39.259334564209,-123.20850372315,6.6199998855591,1.54,md,8,113,0.04617,0.04,nc,nc75483916,2026-12-25T11:53:20.116Z,"1 km SSW of Redwood Valley, CA",earthquake,0.37,0.829999983,0.12,6,automatic,nc,nc
-2026-12-25T11:45:56.417Z,-56.0527,-27.7758,114.591,5,mb,45,86,5.299,0.91,us,us7000u8gw,2026-12-25T12:05:29.040Z,"South Sandwich Islands region",earthquake,12.9,7.995,0.078,53,reviewed,us,us
-2026-12-25T11:43:25.210Z,33.25017,-116.38917,10.16,1.24,ml,70,26,0.02956,0.17,ci,ci41380159,2026-12-25T17:11:02.780Z,"1 km WSW of Borrego Springs, CA",earthquake,0.15,0.34,0.2,26,reviewed,ci,ci
-2026-12-25T11:28:01.796Z,58.251,-151.694,0.2,2.2,ml,10,245,0.5,0.8,ak,aka2026zmcubf,2026-12-25T11:29:52.720Z,"60 km NE of Ouzinkie, Alaska",earthquake,15.9,5.9393,0.1,7,automatic,ak,ak
-2026-12-25T11:08:56.440Z,38.822498321533,-122.8441696167,2.2999999523163,1.3,md,22,75,0.007166,0.02,nc,nc75483906,2026-12-25T11:10:35.104Z,"9 km WNW of The Geysers, CA",earthquake,0.23,0.379999995,0.17,23,automatic,nc,nc
-2026-12-25T11:03:34.930Z,33.96983,-117.90333,8.39,2.41,ml,150,14,0.02969,0.26,ci,ci41380151,2026-12-26T09:40:03.055Z,"1 km SSE of Rowland Heights, CA",earthquake,0.14,0.45,0.21,25,reviewed,ci,ci
-2026-12-25T10:59:55.331Z,59.786,-152.694,98.2,2.3,ml,86,87,0.3,0.6,ak,aka2026zmbvqz,2026-12-25T11:02:53.827Z,"48 km W of Anchor Point, Alaska",earthquake,3.9,2.0115,0.2,46,automatic,ak,ak
-2026-12-25T10:58:59.250Z,33.16633,-115.63983,2.09,1.09,ml,26,48,0.02313,0.19,ci,ci41380143,2026-12-25T11:02:29.064Z,"13 km WNW of Calipatria, CA",earthquake,0.25,0.39,0.12,23,automatic,ci,ci
-2026-12-25T10:58:04.760Z,52.355,-174.11516666667,-2.31,0.83,ml,5,244,0.03241,0.3,av,av93070439,2026-12-26T08:38:36.300Z,"18 km NNE of Atka, Alaska",earthquake,1.35,4.2,0.11097016446833,4,reviewed,av,av
-2026-12-25T10:56:26.779Z,36.91417694,-98.33577728,2.41932869,2.19,ml,27,170.9061356,0.3371684253,0.4722304447,ok,ok2026zext,2026-12-25T10:59:35.934Z,"3 km WNW of Byron, Oklahoma",earthquake,3.607519433,2.781140034,0.19,6,automatic,ok,ok
-2026-12-25T10:55:10.060Z,38.836334228516,-122.80867004394,2.0499999523163,0.95,md,8,91,0.01297,0.01,nc,nc75483891,2026-12-25T10:56:44.870Z,"8 km WNW of Cobb, CA",earthquake,0.45,1.66999996,0.34,10,automatic,nc,nc
-2026-12-25T10:51:12.460Z,19.047332763672,-155.41267395019,33.790000915527,1.78,md,17,218,0.1172,0.180000007,hv,hv75089287,2026-12-25T10:54:45.630Z,"17 km E of Naalehu, Hawaii",earthquake,1.63,1.14999998,0.14031361666971,11,automatic,hv,hv
-2026-12-25T10:48:00.641Z,32.3577,-104.6614,3.635,3.2,mb_lg,34,73,0.299,0.4,us,us7000u8gl,2026-12-25T11:01:32.040Z,"33 km NW of Whites City, New Mexico",earthquake,2.88,5.695,0.079,118,reviewed,us,us
-2026-12-25T10:43:49.720Z,37.588333129883,-121.80616760254,19.049999237061,1.19,md,9,200,0.04261,0.04,nc,nc75483886,2026-12-25T10:45:24.736Z,"8 km ESE of Sunol, CA",earthquake,0.99,0.730000019,0.19,6,automatic,nc,nc
-2026-12-25T10:41:19.534Z,57.254,-155.383,78.8,1.9,ml,12,241,0.6,0.4,ak,aka2026zmbfnd,2026-12-25T10:44:03.586Z,"65 km WSW of Karluk, Alaska",earthquake,26.4,13.8375,0.2,6,automatic,ak,ak
-2026-12-25T10:40:19.655Z,63.13,-150.814,126.8,2.4,ml,57,58,0.6,0.6,ak,aka2026zmbewo,2026-12-25T10:44:12.398Z,"64 km SE of Denali National Park, Alaska",earthquake,3.5,2.4227,0.3,34,automatic,ak,ak
